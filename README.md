@@ -1,6 +1,8 @@
 # Lil Lolbit
 
-Just little lolbit from [Five Nights at Frickbear's 3](https://gamejolt.com/games/frickbears3/930477) on your desktop and and just giggles at you when click. Use RMB to open settings.
+Just little lolbit from [Five Nights at Frickbear's 3](https://gamejolt.com/games/frickbears3/930477) on your desktop and and just giggles at you when click
+
+Use RMB to open settings
 
 > [!WARNING]
 > When you open it, she will shout "HIIIIIIIIII" loudly
