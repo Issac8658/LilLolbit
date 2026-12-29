@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://b8qgopx3lc3yk"]
+
+[ext_resource type="Texture2D" uid="uid://b22x6f321fx6v" path="res://lolbit/lolbit_spritesheet.png" id="1_0f00c"]
+
+[resource]
+atlas = ExtResource("1_0f00c")
+region = Rect2(83, 31, 7, 3)

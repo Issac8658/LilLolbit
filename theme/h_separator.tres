@@ -1,0 +1,11 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://df2q3hqv1g1e4"]
+
+[ext_resource type="Texture2D" uid="uid://cmw8s3cdmm1mp" path="res://theme/ui.png" id="1_sh7yf"]
+
+[resource]
+content_margin_top = 1.0
+content_margin_bottom = 1.0
+texture = ExtResource("1_sh7yf")
+texture_margin_left = 2.0
+texture_margin_right = 2.0
+region_rect = Rect2(22, 6, 4, 2)

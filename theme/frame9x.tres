@@ -1,0 +1,105 @@
+[gd_resource type="Theme" format=3 uid="uid://djlxungcvmb2o"]
+
+[ext_resource type="StyleBox" uid="uid://bc7i152eqpew8" path="res://theme/out2.tres" id="1_36gi7"]
+[ext_resource type="FontFile" uid="uid://c1ctcx5u11etb" path="res://fonts/ari-w9500-bold.ttf" id="1_uvht1"]
+[ext_resource type="StyleBox" uid="uid://c3gnqi5pngyob" path="res://theme/out1.tres" id="1_x8ddj"]
+[ext_resource type="FontFile" uid="uid://q07fnegkhoki" path="res://fonts/ari-w9500.ttf" id="2_a3ywa"]
+[ext_resource type="StyleBox" uid="uid://d04dq5jwv8ovt" path="res://theme/empty.tres" id="2_ieoum"]
+[ext_resource type="StyleBox" uid="uid://5esaapvs0mcx" path="res://theme/in4.tres" id="3_dcvun"]
+[ext_resource type="StyleBox" uid="uid://2fag03ust3e4" path="res://theme/in2.tres" id="3_kvnmi"]
+[ext_resource type="StyleBox" uid="uid://cta6xt80b6g6w" path="res://theme/white.tres" id="3_q6wnv"]
+[ext_resource type="StyleBox" uid="uid://df2q3hqv1g1e4" path="res://theme/h_separator.tres" id="4_2fsw4"]
+[ext_resource type="Texture2D" uid="uid://fbcif2j43a6m" path="res://theme/h_slider_grabber.tres" id="5_ttfhx"]
+[ext_resource type="Texture2D" uid="uid://bfq4m2lol6lkf" path="res://theme/spinbox_down_icon.tres" id="6_0p5pn"]
+[ext_resource type="StyleBox" uid="uid://bkx638kr37rdi" path="res://theme/grabber_zone.tres" id="6_inrko"]
+[ext_resource type="StyleBox" uid="uid://b781jmppb5x6" path="res://theme/in3.tres" id="6_wdpfi"]
+[ext_resource type="Texture2D" uid="uid://cwdsklwm2rja0" path="res://theme/spinbox_disabled_down_icon.tres" id="7_2fsw4"]
+[ext_resource type="StyleBox" uid="uid://cjk0r8318dou5" path="res://theme/in1.tres" id="7_inrko"]
+[ext_resource type="Texture2D" uid="uid://d3017jjqm3iqi" path="res://theme/spinbox_up_icon.tres" id="8_wdpfi"]
+[ext_resource type="Texture2D" uid="uid://ujbuarhjbtnx" path="res://theme/spinbox_disabled_up_icon.tres" id="9_sik48"]
+
+[resource]
+default_font = ExtResource("2_a3ywa")
+default_font_size = 11
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_disabled_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/align_to_largest_stylebox = 0
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 0
+Button/styles/disabled = ExtResource("1_36gi7")
+Button/styles/focus = ExtResource("2_ieoum")
+Button/styles/hover = ExtResource("1_36gi7")
+Button/styles/normal = ExtResource("1_36gi7")
+Button/styles/pressed = ExtResource("3_dcvun")
+HBoxContainer/constants/separation = 0
+HSeparator/constants/separation = 6
+HSeparator/styles/separator = ExtResource("4_2fsw4")
+HSlider/icons/grabber = ExtResource("5_ttfhx")
+HSlider/icons/grabber_disabled = ExtResource("5_ttfhx")
+HSlider/icons/grabber_highlight = ExtResource("5_ttfhx")
+HSlider/styles/grabber_area = ExtResource("2_ieoum")
+HSlider/styles/grabber_area_highlight = ExtResource("2_ieoum")
+HSlider/styles/slider = ExtResource("6_inrko")
+InPanel/base_type = &"PanelContainer"
+InPanel/styles/panel = ExtResource("7_inrko")
+Label/colors/font_color = Color(1, 1, 1, 1)
+LabelBold/base_type = &"Label"
+LabelBold/fonts/font = ExtResource("1_uvht1")
+LineEdit/colors/caret_color = Color(0, 0, 0, 1)
+LineEdit/colors/font_color = Color(0, 0, 0, 1)
+LineEdit/colors/font_selected_color = Color(1, 1, 1, 1)
+LineEdit/colors/selection_color = Color(0, 0, 0.5019608, 1)
+LineEdit/styles/focus = ExtResource("6_wdpfi")
+LineEdit/styles/normal = ExtResource("6_wdpfi")
+LineEdit/styles/read_only = ExtResource("6_wdpfi")
+LinkButton/colors/font_color = Color(0, 0, 1, 1)
+LinkButton/colors/font_hover_color = Color(0, 0, 1, 1)
+LinkButton/colors/font_pressed_color = Color(0, 0, 0.43529412, 1)
+MarginContainer/constants/margin_bottom = 1
+MarginContainer/constants/margin_left = 1
+MarginContainer/constants/margin_right = 1
+MarginContainer/constants/margin_top = 1
+MarginContainerDouble/base_type = &"MarginContainer"
+MarginContainerDouble/constants/margin_bottom = 2
+MarginContainerDouble/constants/margin_left = 2
+MarginContainerDouble/constants/margin_right = 2
+MarginContainerDouble/constants/margin_top = 2
+Panel/styles/panel = ExtResource("1_x8ddj")
+PanelContainer/styles/panel = ExtResource("1_x8ddj")
+RichTextLabel/constants/line_separation = 2
+SpinBox/constants/field_and_buttons_separation = 0
+SpinBox/icons/down = ExtResource("6_0p5pn")
+SpinBox/icons/down_disabled = ExtResource("7_2fsw4")
+SpinBox/icons/down_hover = ExtResource("6_0p5pn")
+SpinBox/icons/down_pressed = ExtResource("6_0p5pn")
+SpinBox/icons/up = ExtResource("8_wdpfi")
+SpinBox/icons/up_disabled = ExtResource("9_sik48")
+SpinBox/icons/up_hover = ExtResource("8_wdpfi")
+SpinBox/icons/up_pressed = ExtResource("8_wdpfi")
+SpinBox/styles/down_background = ExtResource("1_x8ddj")
+SpinBox/styles/down_background_disabled = ExtResource("1_x8ddj")
+SpinBox/styles/down_background_hovered = ExtResource("1_x8ddj")
+SpinBox/styles/down_background_pressed = ExtResource("3_kvnmi")
+SpinBox/styles/up_background = ExtResource("1_x8ddj")
+SpinBox/styles/up_background_disabled = ExtResource("1_x8ddj")
+SpinBox/styles/up_background_hovered = ExtResource("1_x8ddj")
+SpinBox/styles/up_background_pressed = ExtResource("3_kvnmi")
+TitlebarPanel/base_type = &"PanelContainer"
+TitlebarPanel/styles/panel = ExtResource("3_q6wnv")
+WindowContentMargin/base_type = &"MarginContainer"
+WindowContentMargin/constants/margin_bottom = 4
+WindowContentMargin/constants/margin_left = 4
+WindowContentMargin/constants/margin_right = 4
+WindowContentMargin/constants/margin_top = 2

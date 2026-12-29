@@ -1,0 +1,1114 @@
+[gd_scene format=3 uid="uid://bbp0vsj26h3fj"]
+
+[ext_resource type="Script" uid="uid://daf1jhpdifxse" path="res://scripts/controller.gd" id="1_2cqfq"]
+[ext_resource type="SpriteFrames" uid="uid://dhkynxnmxrrou" path="res://lolbit/tail_animations.tres" id="1_4c57u"]
+[ext_resource type="Texture2D" uid="uid://bhvykgr513b5x" path="res://lolbit/body.tres" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://c6xkrbfplqly7" path="res://lolbit/arm_root.tres" id="3_82xsv"]
+[ext_resource type="Texture2D" uid="uid://bigc5khs5rton" path="res://lolbit/head.tres" id="3_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bp26a1hpevt24" path="res://lolbit/face/eyes/normal.tres" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://c3h37m78yy7qe" path="res://lolbit/arm_end.tres" id="4_getpj"]
+[ext_resource type="Texture2D" uid="uid://b58orr7l2buxi" path="res://lolbit/arm_middle.tres" id="4_ryguw"]
+[ext_resource type="Texture2D" uid="uid://cl0r8rxci3iyy" path="res://lolbit/face/eyes/halfclosed.tres" id="5_272bh"]
+[ext_resource type="Texture2D" uid="uid://cpglcan1vprc0" path="res://lolbit/face/eyes/squeezed.tres" id="5_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bjli5ly5re3do" path="res://lolbit/face/mouth/smile.tres" id="7_5vw27"]
+[ext_resource type="Texture2D" uid="uid://b8qgopx3lc3yk" path="res://lolbit/face/details/detail1.tres" id="8_5vw27"]
+[ext_resource type="Texture2D" uid="uid://d1h7faud6dwxu" path="res://lolbit/face/mouth/sad.tres" id="8_kek77"]
+[ext_resource type="Texture2D" uid="uid://bgadua1x36hi5" path="res://lolbit/face/mouth/opened.tres" id="9_4c57u"]
+[ext_resource type="Texture2D" uid="uid://d4jfvhvtxvv7t" path="res://lolbit/face/mouth/opened2.tres" id="10_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://b8a1yuqvv35aj" path="res://lolbit/face/mouth/opened_sad.tres" id="11_074og"]
+[ext_resource type="AudioStream" uid="uid://t80gn2hg7o2s" path="res://sounds/lolbit/Lolbithai.ogg" id="11_efxa6"]
+[ext_resource type="AudioStream" uid="uid://bv50sm81ditfa" path="res://sounds/lolbit/Lolbitgiggle1.ogg" id="12_w48qg"]
+[ext_resource type="AudioStream" uid="uid://boycb1bvbvkv" path="res://sounds/lolbit/Lolbitgiggle2.ogg" id="13_w48qg"]
+[ext_resource type="AudioStream" uid="uid://62fwhwfdb1xa" path="res://sounds/lolbit/Lolbitlmao.ogg" id="13_yaehf"]
+[ext_resource type="AudioStream" uid="uid://degc1fh2qk2dt" path="res://sounds/lolbit/Lolbitgiggle3.ogg" id="14_vivmo"]
+[ext_resource type="Theme" uid="uid://djlxungcvmb2o" path="res://theme/frame9x.tres" id="22_ryguw"]
+[ext_resource type="Script" uid="uid://c2bw8odltbuq8" path="res://scripts/settings.gd" id="23_0odxb"]
+[ext_resource type="Texture2D" uid="uid://d3swtxfjjmxq3" path="res://theme/hide_button_icon.tres" id="23_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://cuuqwfelbk8p3" path="res://theme/close_button_icon.tres" id="24_0odxb"]
+[ext_resource type="Texture2D" uid="uid://mdu7q6xem0n3" path="res://theme/deathcoin.tres" id="26_a6jrf"]
+[ext_resource type="Texture2D" uid="uid://c78orotr4rlac" path="res://theme/zero.tres" id="27_xuqvo"]
+
+[sub_resource type="Animation" id="Animation_dg77c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Bottom/Body/Head/Eyes/Normal:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head/Eyes/Squeezed:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Body/Head/Mouth/Smile:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Body/Head/Mouth/Opened:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bottom:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Bottom/Body/Head/Mouth/Opened2:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Bottom/Body/Head/Eyes/HalfClosed:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Bottom/Body/Head/Mouth/Sad:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Bottom/Body/Head/Mouth/OpenedSad:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Bottom/Body/Head:rotation")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Bottom/Body/Tail:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_getpj"]
+resource_name = "exit"
+length = 0.73333335
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../LolbitSounds")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("13_yaehf")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head/Eyes/Normal:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Body/Head/Eyes/HalfClosed:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Body/Head/Mouth/Smile:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bottom/Body/Head/Mouth/Sad:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.26666668, 0.6280708),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [true, true, false, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Bottom/Body/Head/Mouth/OpenedSad:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.2, 0.26666668, 0.6280708),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_vivmo"]
+resource_name = "giggle1"
+length = 0.8333333
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../LolbitSounds")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("12_w48qg")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head/Mouth/Opened2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.016666668, 0.6650926),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Body/Head/Eyes/Squeezed:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.6666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Body/Head/Eyes/Normal:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.6666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bottom:scale")
+tracks/4/interp = 5
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.2, 0.38333333, 0.4, 0.5416667, 0.55833334, 0.73333335),
+"transitions": PackedFloat32Array(1, 0.48296815, 1.9318731, 1, 0.5176324, 1, 0.34151012, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.943), Vector2(1, 0.925), Vector2(1, 0.99), Vector2(1, 0.9), Vector2(1, 0.925), Vector2(1, 0.898), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_yaehf"]
+resource_name = "giggle2"
+length = 0.53333336
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../LolbitSounds")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("13_w48qg")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head/Mouth/Opened2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.016666668, 0.45833334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Body/Head/Eyes/Squeezed:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.45833334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Body/Head/Eyes/Normal:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.45833334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bottom:scale")
+tracks/4/interp = 5
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.108333334, 0.18333334, 0.2, 0.29166666, 0.30833334, 0.325, 0.43333334),
+"transitions": PackedFloat32Array(1, 0.48296815, 1.9318731, 1, 0.5176324, 1, 1, 0.46651652, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.943), Vector2(1, 0.925), Vector2(1, 0.99), Vector2(1, 0.9), Vector2(1, 0.925), Vector2(1, 0.898), Vector2(1, 0.898), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_074og"]
+resource_name = "giggle3"
+length = 0.6
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../LolbitSounds")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("14_vivmo")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head/Mouth/Opened2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.016666668, 0.55),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Body/Head/Eyes/Squeezed:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.55),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Body/Head/Eyes/Normal:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.55),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bottom:scale")
+tracks/4/interp = 5
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.018889345, 0.1, 0.20833334, 0.225, 0.3, 0.3166667, 0.4, 0.41666666, 0.5),
+"transitions": PackedFloat32Array(1, 0.48296815, 1.9318731, 1, 0.5176324, 1, 0.46651652, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.943), Vector2(1, 0.925), Vector2(1, 0.99), Vector2(1, 0.9), Vector2(1, 0.925), Vector2(1, 0.898), Vector2(1, 0.929), Vector2(1, 0.875), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_efxa6"]
+resource_name = "haiii"
+length = 1.1666666
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../LolbitSounds")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("11_efxa6")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head/Eyes/Normal:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.08077664, 0.91277605),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bottom/Body/Head/Eyes/Squeezed:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.08077664, 0.91277605),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Bottom/Body/Head/Mouth/Smile:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.08077664, 0.91277605),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bottom/Body/Head/Mouth/Opened:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.08077664, 0.91277605),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Bottom:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.08481547, 0.9, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.085, 0.915), Vector2(1.116, 0.884), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_2cqfq"]
+resource_name = "idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Bottom:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(0.5743491, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.025, 0.975), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ryguw"]
+resource_name = "move_down"
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_cegan"]
+resource_name = "move_left"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.7853981633974483]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.4363323129985824]
+}
+
+[sub_resource type="Animation" id="Animation_82xsv"]
+resource_name = "move_right"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.7853981633974483]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bottom/Body/Head:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.4363323129985824]
+}
+
+[sub_resource type="Animation" id="Animation_d13ii"]
+resource_name = "move_up"
+length = 0.001
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dg77c"]
+_data = {
+&"RESET": SubResource("Animation_dg77c"),
+&"exit": SubResource("Animation_getpj"),
+&"giggle1": SubResource("Animation_vivmo"),
+&"giggle2": SubResource("Animation_yaehf"),
+&"giggle3": SubResource("Animation_074og"),
+&"haiii": SubResource("Animation_efxa6"),
+&"idle": SubResource("Animation_2cqfq"),
+&"move_down": SubResource("Animation_ryguw"),
+&"move_left": SubResource("Animation_cegan"),
+&"move_right": SubResource("Animation_82xsv"),
+&"move_up": SubResource("Animation_d13ii")
+}
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_getpj"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_getpj"]
+animation = &"move_left"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ryguw"]
+animation = &"move_right"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_d13ii"]
+animation = &"move_up"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1u8w0"]
+animation = &"move_down"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_kq58d"]
+animation = &"RESET"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_getpj"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_getpj")
+blend_point_0/pos = Vector2(-1, 0)
+blend_point_0/name = &"move_left"
+blend_point_1/node = SubResource("AnimationNodeAnimation_ryguw")
+blend_point_1/pos = Vector2(1, 0)
+blend_point_1/name = &"move_right"
+blend_point_2/node = SubResource("AnimationNodeAnimation_d13ii")
+blend_point_2/pos = Vector2(0, -1)
+blend_point_2/name = &"move_up"
+blend_point_3/node = SubResource("AnimationNodeAnimation_1u8w0")
+blend_point_3/pos = Vector2(0, 1)
+blend_point_3/name = &"move_down"
+blend_point_4/node = SubResource("AnimationNodeAnimation_kq58d")
+blend_point_4/pos = Vector2(0, 0)
+blend_point_4/name = &"RESET"
+triangles = PackedInt32Array(1, 3, 4, 0, 3, 4, 1, 2, 4, 0, 2, 4)
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_074og"]
+animation = &"exit"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0odxb"]
+animation = &"giggle1"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_lswn8"]
+animation = &"giggle2"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_a6jrf"]
+animation = &"giggle3"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xuqvo"]
+animation = &"haiii"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_qsp4k"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kq58d"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_htxhm"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jq2sk"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4k2k6"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0rl1p"]
+break_loop_at_end = true
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ok6jj"]
+break_loop_at_end = true
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_facbu"]
+break_loop_at_end = true
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vivmo"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_cegan"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_82xsv"]
+reset = false
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_b1qrp"]
+states/End/position = Vector2(700, 106)
+states/Start/position = Vector2(197, 106)
+states/exit/node = SubResource("AnimationNodeAnimation_074og")
+states/exit/position = Vector2(600, 106)
+states/giggle1/node = SubResource("AnimationNodeAnimation_0odxb")
+states/giggle1/position = Vector2(389, 10)
+states/giggle2/node = SubResource("AnimationNodeAnimation_lswn8")
+states/giggle2/position = Vector2(494, 10)
+states/giggle3/node = SubResource("AnimationNodeAnimation_a6jrf")
+states/giggle3/position = Vector2(600, 10)
+states/haiii/node = SubResource("AnimationNodeAnimation_xuqvo")
+states/haiii/position = Vector2(298, 106)
+states/idle/node = SubResource("AnimationNodeAnimation_qsp4k")
+states/idle/position = Vector2(494, 106)
+transitions = ["Start", "haiii", SubResource("AnimationNodeStateMachineTransition_kq58d"), "idle", "giggle1", SubResource("AnimationNodeStateMachineTransition_htxhm"), "idle", "giggle2", SubResource("AnimationNodeStateMachineTransition_jq2sk"), "idle", "giggle3", SubResource("AnimationNodeStateMachineTransition_4k2k6"), "giggle1", "idle", SubResource("AnimationNodeStateMachineTransition_0rl1p"), "giggle2", "idle", SubResource("AnimationNodeStateMachineTransition_ok6jj"), "giggle3", "idle", SubResource("AnimationNodeStateMachineTransition_facbu"), "haiii", "idle", SubResource("AnimationNodeStateMachineTransition_vivmo"), "idle", "exit", SubResource("AnimationNodeStateMachineTransition_cegan"), "exit", "End", SubResource("AnimationNodeStateMachineTransition_82xsv")]
+graph_offset = Vector2(20, -11)
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_vivmo"]
+nodes/output/position = Vector2(220, 60)
+nodes/Moving/node = SubResource("AnimationNodeBlendSpace2D_getpj")
+nodes/Moving/position = Vector2(-280, 60)
+nodes/Add2/node = SubResource("AnimationNodeAdd2_getpj")
+nodes/Add2/position = Vector2(-40, 60)
+nodes/StateMachine/node = SubResource("AnimationNodeStateMachine_b1qrp")
+nodes/StateMachine/position = Vector2(-280, 320)
+node_connections = [&"output", 0, &"Add2", &"Add2", 0, &"Moving", &"Add2", 1, &"StateMachine"]
+
+[sub_resource type="AnimationNodeObserverBlendSpace" id="AnimationNodeObserverBlendSpace_seu75"]
+
+[node name="Control" type="Control" unique_id=877760637 node_paths=PackedStringArray("hitbox", "animator", "center", "tail_sprite", "settings_window", "exit_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2cqfq")
+hitbox = NodePath("Hitbox")
+animator = NodePath("AnimationTree")
+center = NodePath("Center")
+tail_sprite = NodePath("Center/Bottom/Body/Tail/AnimatedSprite2D")
+settings_window = NodePath("Window")
+exit_button = NodePath("Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer/PanelContainer")
+
+[node name="Center" type="Node2D" parent="." unique_id=1010806278]
+position = Vector2(65, 48)
+
+[node name="Bottom" type="Node2D" parent="Center" unique_id=1085863785]
+position = Vector2(0, 52)
+
+[node name="Body" type="Node2D" parent="Center/Bottom" unique_id=1835271064]
+position = Vector2(0, -17)
+
+[node name="Tail" type="Node2D" parent="Center/Bottom/Body" unique_id=907544656]
+position = Vector2(12, 0)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Center/Bottom/Body/Tail" unique_id=1099899600]
+position = Vector2(-13, -20)
+sprite_frames = ExtResource("1_4c57u")
+animation = &"tudi-sudi"
+centered = false
+
+[node name="ArmRoot" type="Node2D" parent="Center/Bottom/Body" unique_id=191478403]
+visible = false
+position = Vector2(15, -8)
+
+[node name="BodySprite2" type="Sprite2D" parent="Center/Bottom/Body/ArmRoot" unique_id=1568084321]
+position = Vector2(-5, -5)
+texture = ExtResource("3_82xsv")
+centered = false
+
+[node name="ArmMiddle" type="Node2D" parent="Center/Bottom/Body/ArmRoot" unique_id=1801446210]
+z_index = 1
+position = Vector2(7, 0)
+
+[node name="BodySprite3" type="Sprite2D" parent="Center/Bottom/Body/ArmRoot/ArmMiddle" unique_id=2109593749]
+position = Vector2(-2, -5)
+texture = ExtResource("4_ryguw")
+centered = false
+
+[node name="ArmEnd" type="Node2D" parent="Center/Bottom/Body/ArmRoot/ArmMiddle" unique_id=330066987]
+position = Vector2(8, 0)
+
+[node name="BodySprite3" type="Sprite2D" parent="Center/Bottom/Body/ArmRoot/ArmMiddle/ArmEnd" unique_id=1071676624]
+position = Vector2(-3, -8)
+texture = ExtResource("4_getpj")
+centered = false
+
+[node name="BodySprite" type="Sprite2D" parent="Center/Bottom/Body" unique_id=1421666370]
+position = Vector2(-18, -19)
+texture = ExtResource("1_h2yge")
+centered = false
+
+[node name="Head" type="Node2D" parent="Center/Bottom/Body" unique_id=1109863341]
+position = Vector2(0, -20)
+
+[node name="HeadSprite" type="Sprite2D" parent="Center/Bottom/Body/Head" unique_id=434923092]
+position = Vector2(-33, -53)
+texture = ExtResource("3_lquwl")
+centered = false
+
+[node name="Eyes" type="Node2D" parent="Center/Bottom/Body/Head" unique_id=1417106322]
+position = Vector2(0, -10)
+
+[node name="Normal" type="Sprite2D" parent="Center/Bottom/Body/Head/Eyes" unique_id=2121480015]
+position = Vector2(-17, -5)
+texture = ExtResource("4_1bvp3")
+centered = false
+
+[node name="HalfClosed" type="Sprite2D" parent="Center/Bottom/Body/Head/Eyes" unique_id=1280457514]
+visible = false
+position = Vector2(-18, -5)
+texture = ExtResource("5_272bh")
+centered = false
+
+[node name="Squeezed" type="Sprite2D" parent="Center/Bottom/Body/Head/Eyes" unique_id=2016893506]
+visible = false
+position = Vector2(-15, -4)
+texture = ExtResource("5_lquwl")
+centered = false
+
+[node name="Mouth" type="Node2D" parent="Center/Bottom/Body/Head" unique_id=1352261096]
+position = Vector2(0, -5)
+
+[node name="Smile" type="Sprite2D" parent="Center/Bottom/Body/Head/Mouth" unique_id=654758582]
+position = Vector2(-6, -2)
+texture = ExtResource("7_5vw27")
+centered = false
+
+[node name="Sad" type="Sprite2D" parent="Center/Bottom/Body/Head/Mouth" unique_id=1126838931]
+visible = false
+position = Vector2(-4, -2)
+texture = ExtResource("8_kek77")
+centered = false
+
+[node name="Opened" type="Sprite2D" parent="Center/Bottom/Body/Head/Mouth" unique_id=917854554]
+visible = false
+position = Vector2(-7, -1)
+texture = ExtResource("9_4c57u")
+centered = false
+
+[node name="OpenedSad" type="Sprite2D" parent="Center/Bottom/Body/Head/Mouth" unique_id=291294377]
+visible = false
+position = Vector2(-4, -1)
+texture = ExtResource("11_074og")
+centered = false
+
+[node name="Opened2" type="Sprite2D" parent="Center/Bottom/Body/Head/Mouth" unique_id=1041040074]
+visible = false
+position = Vector2(-6, -1)
+texture = ExtResource("10_ycdy4")
+centered = false
+
+[node name="Details" type="Node2D" parent="Center/Bottom/Body/Head" unique_id=1462357263]
+position = Vector2(0, -10)
+
+[node name="Detail1" type="Sprite2D" parent="Center/Bottom/Body/Head/Details" unique_id=1144185798]
+visible = false
+position = Vector2(-4, -2)
+texture = ExtResource("8_5vw27")
+centered = false
+
+[node name="Hitbox" type="Control" parent="." unique_id=2137015862]
+anchors_preset = 0
+offset_left = 32.0
+offset_top = 10.0
+offset_right = 102.0
+offset_bottom = 100.0
+
+[node name="LolbitSounds" type="AudioStreamPlayer" parent="." unique_id=1197271115]
+
+[node name="LolbitAnimator" type="AnimationPlayer" parent="." unique_id=576791128]
+root_node = NodePath("../Center")
+libraries/ = SubResource("AnimationLibrary_dg77c")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1855046783]
+active = false
+root_node = NodePath("../Center")
+tree_root = SubResource("AnimationNodeBlendTree_vivmo")
+anim_player = NodePath("../LolbitAnimator")
+parameters/Moving/blend_position = Vector2(-0.004319668, 0.06849313)
+parameters/Moving/observer = SubResource("AnimationNodeObserverBlendSpace_seu75")
+parameters/Add2/add_amount = 1.0
+
+[node name="Window" type="Window" parent="." unique_id=2120786738 node_paths=PackedStringArray("titlebar", "close_button", "hide_button", "lolbit_scale_spinbox", "interface_scale_spinbox", "volume_spinbox")]
+disable_3d = true
+canvas_item_default_texture_filter = 0
+oversampling_override = 1.0
+initial_position = 2
+size = Vector2i(230, 245)
+unresizable = true
+borderless = true
+maximize_disabled = true
+theme = ExtResource("22_ryguw")
+script = ExtResource("23_0odxb")
+titlebar = NodePath("PanelContainer/MarginContainer/VBoxContainer/PanelContainer")
+close_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/HBoxContainer/CloseButton")
+hide_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/HBoxContainer/HideButton")
+lolbit_scale_spinbox = NodePath("PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/SpinBox")
+interface_scale_spinbox = NodePath("PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer2/SpinBox")
+volume_spinbox = NodePath("PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/Volume/SpinBox")
+
+[node name="PanelContainer" type="PanelContainer" parent="Window" unique_id=384921522]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer" unique_id=1646446484]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/MarginContainer" unique_id=833078350]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer" unique_id=589743513]
+self_modulate = Color(1, 0, 0, 1)
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+theme_type_variation = &"TitlebarPanel"
+
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/PanelContainer" unique_id=1129921184]
+layout_mode = 2
+theme_type_variation = &"MarginContainerDouble"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=1906501481]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Window/PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=157717754]
+custom_minimum_size = Vector2(0, 13)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 20
+theme_type_variation = &"LabelBold"
+text = "Settings idk"
+vertical_alignment = 2
+
+[node name="HideButton" type="Button" parent="Window/PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=372235559]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+icon = ExtResource("23_1u8w0")
+icon_alignment = 1
+
+[node name="Sep" type="Control" parent="Window/PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=358097561]
+custom_minimum_size = Vector2(2, 0)
+layout_mode = 2
+
+[node name="CloseButton" type="Button" parent="Window/PanelContainer/MarginContainer/VBoxContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1255786975]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+icon = ExtResource("24_0odxb")
+icon_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer" unique_id=1709055596]
+layout_mode = 2
+size_flags_vertical = 3
+theme_type_variation = &"WindowContentMargin"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1398494350]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=243604702]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=548325314]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(0, 13)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Lolbit scale"
+vertical_alignment = 2
+
+[node name="SpinBox" type="SpinBox" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=288395803]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+min_value = 1.0
+max_value = 5.0
+value = 1.0
+rounded = true
+format = "x%s"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1190619972]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=750522613]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(0, 13)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Interface scale"
+vertical_alignment = 2
+
+[node name="SpinBox" type="SpinBox" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=412184789]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+min_value = 1.0
+max_value = 5.0
+value = 1.0
+rounded = true
+format = "x%s"
+
+[node name="Volume" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=870862554]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/Volume" unique_id=1219090492]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(0, 13)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Volume"
+vertical_alignment = 2
+
+[node name="SpinBox" type="SpinBox" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/Volume" unique_id=1573838759]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+value = 100.0
+rounded = true
+format = "%s%%"
+
+[node name="HSeparator2" type="HSeparator" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=2133096624]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=551759556]
+layout_mode = 2
+theme_type_variation = &"InPanel"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer" unique_id=626944556]
+custom_minimum_size = Vector2(0, 65)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=2126792227]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="PanelContainer" type="Button" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer" unique_id=379806398]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+icon = ExtResource("26_a6jrf")
+icon_alignment = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer" unique_id=367698300]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer/PanelContainer2" unique_id=1654506499]
+layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer/PanelContainer2/MarginContainer" unique_id=630583918]
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("27_xuqvo")
+stretch_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1478354700]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1940943743]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer" unique_id=317132365]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Label" type="Label" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer3" unique_id=1162705138]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+text = "Just Lolbit from"
+
+[node name="Control" type="Control" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer3" unique_id=505815262]
+custom_minimum_size = Vector2(4, 0)
+layout_mode = 2
+
+[node name="LinkButton2" type="LinkButton" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/HBoxContainer3" unique_id=1993003044]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "Five Nights at Frickbear's 3"
+uri = "https://gamejolt.com/games/frickbears3/930477"
+
+[node name="Label2" type="Label" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer" unique_id=1818786369]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+text = "as a desktop pet. Not sure why, but she’s
+pretty cool"
+
+[node name="LinkButton" type="LinkButton" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=622155721]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "Telegram Channel (ru)"
+uri = "https://t.me/WorldRefuge"
+
+[connection signal="pressed" from="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer/PanelContainer" to="Window" method="save_conf"]
+[connection signal="pressed" from="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer/PanelContainer" to="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PanelContainer/HBoxContainer/VBoxContainer" method="hide"]
