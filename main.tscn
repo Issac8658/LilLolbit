@@ -909,6 +909,7 @@ canvas_item_default_texture_filter = 0
 oversampling_override = 1.0
 initial_position = 2
 size = Vector2i(230, 245)
+visible = false
 unresizable = true
 borderless = true
 maximize_disabled = true
@@ -1104,9 +1105,18 @@ layout_mode = 2
 text = "as a desktop pet. Not sure why, but she’s
 pretty cool"
 
-[node name="LinkButton" type="LinkButton" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=622155721]
+[node name="HBoxContainer3" type="HBoxContainer" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1770867520]
+layout_mode = 2
+
+[node name="Github" type="LinkButton" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=622155721]
 layout_mode = 2
 size_flags_horizontal = 8
+text = "Github repository"
+uri = "https://github.com/Issac8658/LilLolbit"
+
+[node name="Channel" type="LinkButton" parent="Window/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=751768360]
+layout_mode = 2
+size_flags_horizontal = 10
 text = "Telegram Channel (ru)"
 uri = "https://t.me/WorldRefuge"
 
